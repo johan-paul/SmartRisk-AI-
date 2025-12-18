@@ -1,0 +1,31 @@
+date,description,amount,type
+2025-07-01,Salary Credit,15000,credit
+2025-07-03,Online Shopping - Flipkart,5000,debit
+2025-07-04,Zomato Food Order,1200,debit
+2025-07-06,Petrol Pump,800,debit
+2025-07-08,Movie Tickets,600,debit
+2025-07-10,Mobile EMI,2500,debit
+2025-07-12,Restaurant Dinner,1500,debit
+2025-07-15,Loan Repayment,3000,debit
+2025-07-18,Online Gaming Purchase,1000,debit
+2025-07-21,Electricity Bill,1200,debit
+2025-07-23,Water Bill,500,debit
+2025-07-25,Grocery Store,4000,debit
+2025-07-27,Mobile Recharge,399,debit
+2025-07-28,Shopping Mall Purchase,4500,debit
+2025-07-30,Netflix Subscription,499,debit
+2025-08-01,Salary Credit,15000,credit
+2025-08-02,Online Shopping - Amazon,5500,debit
+2025-08-03,Zomato Food Order,1500,debit
+2025-08-05,Petrol Pump,900,debit
+2025-08-07,Movie Tickets,700,debit
+2025-08-09,Mobile EMI,2500,debit
+2025-08-11,Restaurant Dinner,1600,debit
+2025-08-14,Loan Repayment,3000,debit
+2025-08-16,Online Gaming Purchase,1200,debit
+2025-08-19,Electricity Bill,1100,debit
+2025-08-21,Water Bill,500,debit
+2025-08-23,Grocery Store,4500,debit
+2025-08-25,Mobile Recharge,450,debit
+2025-08-27,Shopping Mall Purchase,4200,debit
+2025-08-29,Netflix Subscription,499,debit

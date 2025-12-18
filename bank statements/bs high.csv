@@ -1,0 +1,12 @@
+date,description,amount,type
+2024-05-01,Salary May,25000,credit
+2024-05-02,Groceries,3000,debit
+2024-05-03,Mobile Recharge,300,debit
+2024-05-05,Electricity Bill,1200,debit
+2024-05-10,Freelance Payment,5000,credit
+2024-05-15,Rent,8000,debit
+2024-05-20,Restaurant,1200,debit
+2024-06-01,Salary June,25000,credit
+2024-06-04,Groceries,3200,debit
+2024-06-10,Freelance Payment,4000,credit
+2024-06-14,Travel,500,debit

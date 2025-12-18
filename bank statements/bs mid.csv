@@ -1,0 +1,19 @@
+date,description,amount,type
+2025-07-01,Salary Credit,40000,Credit
+2025-07-03,Groceries,8000,Debit
+2025-07-05,Rent,9000,Debit
+2025-07-10,Electricity Bill,2000,Debit
+2025-07-12,Mobile Recharge,500,Debit
+2025-07-15,Petrol,2500,Debit
+2025-07-18,Restaurant,3000,Debit
+2025-07-20,Online Shopping,2000,Debit
+2025-07-25,Water Bill,500,Debit
+2025-08-01,Salary Credit,40000,Credit
+2025-08-03,Groceries,8500,Debit
+2025-08-05,Rent,9000,Debit
+2025-08-10,Electricity Bill,2100,Debit
+2025-08-12,Mobile Recharge,500,Debit
+2025-08-15,Petrol,2600,Debit
+2025-08-18,Restaurant,2800,Debit
+2025-08-20,Online Shopping,2300,Debit
+2025-08-25,Water Bill,500,Debit

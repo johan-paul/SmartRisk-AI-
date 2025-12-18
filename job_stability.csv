@@ -1,0 +1,51 @@
+job_title,stability_score
+Government Teacher,0.92
+Bank Manager,0.88
+Software Engineer,0.78
+Data Scientist,0.82
+Delivery Rider,0.55
+Freelancer,0.50
+Daily Wage Worker,0.30
+Shopkeeper,0.60
+Doctor,0.90
+Nurse,0.85
+Police Officer,0.87
+Lawyer,0.80
+Accountant,0.75
+Farmer,0.58
+Engineer,0.76
+Electrician,0.65
+Plumber,0.64
+Construction Worker,0.55
+Marketing Executive,0.70
+Sales Representative,0.68
+Teacher,0.80
+Professor,0.86
+Student,0.45
+IT Support Specialist,0.74
+Civil Servant,0.90
+Chartered Accountant,0.88
+Hotel Manager,0.72
+Tour Guide,0.66
+Driver,0.57
+Artist,0.50
+Musician,0.48
+Photographer,0.52
+Content Creator,0.50
+Pilot,0.89
+Flight Attendant,0.70
+Scientist,0.88
+Researcher,0.84
+Lab Technician,0.76
+Pharmacist,0.82
+Retail Store Manager,0.69
+Security Guard,0.60
+Warehouse Worker,0.58
+Mechanic,0.62
+Fashion Designer,0.55
+Interior Designer,0.57
+Event Planner,0.65
+Bank Clerk,0.72
+Civil Engineer,0.78
+Mechanical Engineer,0.77
+Chemical Engineer,0.79
